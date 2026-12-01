@@ -11,7 +11,7 @@ export const profile = {
   email: 'nabeel.dev.eng@gmail.com',
   phone: '+923117064200',
   phoneDisplay: '+92 311 7064200',
-  linkedin: 'https://www.linkedin.com/in/nabeelamjaddev/',
+  linkedin: 'https://www.linkedin.com/in/nabeelahmaddev/',
   cvPath: '/nabeel-full-stack-engineer-cv.pdf',
   availability: 'Open to select engineering roles',
   // Rotating words that "stream" in the hero, echoing his LLM-streaming work.
@@ -30,14 +30,14 @@ export const profile = {
 // Two-part bio rewritten from the CV summary.
 export const about = {
   lead:
-    'Full-Stack Engineer with 6+ years building scalable, cloud-native applications on Next.js, NestJS, and distributed microservices.',
+    'Full Stack Software Engineer with 7 years of experience building web platforms end to end, mainly with NestJS and Node.js on the backend and Next.js, React, and React Native on the frontend.',
   body: [
-    'I work across the whole stack — from event-driven backend services deployed on AWS and GCP to high-performance, SEO-friendly front-ends. My focus is production-grade systems where scalability, reliability, and performance are non-negotiable.',
-    'Most recently I’ve gone deep on AI: LLM-powered features, RAG pipelines, and intelligent automation woven directly into the products I build.',
+    'I work across the whole stack — from event-driven backend services and microservices on AWS and GCP to high-performance, SEO-friendly front-ends. My focus is production-grade systems where scalability, reliability, and performance are non-negotiable. Currently leading a multi-tenant cybersecurity risk and learning platform built around a deterministic scoring engine with a RAG layer on top.',
+    'I led engineering on Keyhole, a social listening platform acquired by Muck Rack in 2024. Most recently I\'ve gone deep on AI: RAG pipelines, LLM-powered features, and intelligent automation woven directly into the products I build.',
   ],
   facts: [
     { label: 'Based in', value: 'Lahore, Pakistan' },
-    { label: 'Experience', value: '6+ years' },
+    { label: 'Experience', value: '7+ years' },
     { label: 'Focus', value: 'AI · Cloud · Scale' },
     { label: 'Status', value: 'Open to work' },
   ],
@@ -155,7 +155,7 @@ export const projects: Project[] = [
     challenge:
       'Brands, agencies, and institutions needed analytics that go beyond vanity metrics to real decisions.',
     solution:
-      'Integrated React, Node.js, Express, CakePHP, and NestJS with MySQL to power Keyhole’s comprehensive social analytics.',
+      'Integrated React, Node.js, Express, CakePHP, and NestJS with MySQL to power Keyhole\'s comprehensive social analytics.',
     result:
       'A social insights platform, now part of Muck Rack, helping teams monitor presence and make data-driven decisions.',
     tech: ['React', 'Node.js', 'Express', 'NestJS', 'MySQL'],
@@ -177,6 +177,36 @@ export const projects: Project[] = [
     image: '/projects/nanoapply.jpeg',
     accent: ['#22D3EE', '#6366F1'],
   },
+  {
+    name: 'PropToc',
+    tagline: 'AI-powered property inspection & maintenance marketplace',
+    url: 'https://proptoc-demo.vercel.app',
+    role: 'Full-Stack Engineer',
+    challenge:
+      'Homeowners needed a trusted way to get property inspections, understand defects clearly, and hire vetted maintenance vendors — all in one flow.',
+    solution:
+      'Launched a two-sided marketplace with a React Native customer app, Next.js admin and vendor portals, and NestJS services on PostgreSQL. A report engine converts structured inspection data into server-rendered PDFs with inline photos, severity indicators, and weighted defect scores, with an LLM layer that cleans up inspector notes and drafts summaries. Anonymous sealed bidding keeps vendors honest; milestone payments (50% up front, 50% on customer approval) protect both sides.',
+    result:
+      'End-to-end property inspection and maintenance lifecycle on one platform, from booking through sealed bids, AI-enhanced reports, milestone payments, and dispute resolution.',
+    tech: ['React Native', 'Next.js', 'NestJS', 'PostgreSQL', 'S3', 'LLM'],
+    image: '/projects/proptoc.jpeg',
+    accent: ['#10B981', '#6366F1'],
+  },
+  {
+    name: 'Ortium',
+    tagline: 'AI sales enablement for marketing agencies',
+    url: 'https://ortium.ai',
+    role: 'Full-Stack Engineer',
+    challenge:
+      'Marketing agencies spent hours manually researching prospects and writing one-size-fits-all sales materials that failed to convert.',
+    solution:
+      'Built a Next.js and Node.js platform integrating a Marketing Analysis Agent that researches a prospect\'s marketing, customers, and competitors autonomously, plus a Sales Microsite Builder that gives each prospect a personalised buying experience generated from that research.',
+    result:
+      'AI-driven prospect research and personalised microsites that cut agency sales prep time and lift prospect engagement.',
+    tech: ['Next.js', 'Node.js', 'AI Agents', 'LLM'],
+    image: '/projects/ortium.jpeg',
+    accent: ['#F59E0B', '#EC4899'],
+  },
 ];
 
 export type SkillGroup = {
@@ -185,17 +215,37 @@ export type SkillGroup = {
 };
 
 export const skillGroups: SkillGroup[] = [
-  { category: 'Languages', items: ['JavaScript', 'TypeScript', 'PHP', 'Python'] },
+  {
+    category: 'Languages',
+    items: ['JavaScript', 'TypeScript', 'Python', 'PHP', 'Java', 'SQL'],
+  },
   {
     category: 'AI & LLM',
-    items: ['OpenAI API', 'RAG', 'LLM Integration', 'AI Workflows', 'AI Automation', 'AI Chatbots'],
+    items: ['OpenAI API', 'Claude API', 'Vertex AI', 'RAG Pipelines', 'Vector Search', 'Embeddings', 'LLM Workflows', 'Prompt Engineering'],
   },
-  { category: 'Frontend', items: ['Next.js', 'React', 'Redux', 'Tailwind CSS'] },
-  { category: 'Backend', items: ['Node.js', 'NestJS', 'Express'] },
-  { category: 'Databases', items: ['PostgreSQL', 'MySQL', 'MongoDB', 'Supabase'] },
+  {
+    category: 'Frontend',
+    items: ['Next.js', 'React', 'React Native', 'Vue.js', 'Nuxt.js', 'Redux', 'Tailwind CSS', 'Material-UI'],
+  },
+  {
+    category: 'Backend',
+    items: ['Node.js', 'NestJS', 'Express', 'FastAPI', 'GraphQL', 'BullMQ', 'Prisma', 'TypeORM'],
+  },
+  {
+    category: 'Databases',
+    items: ['PostgreSQL', 'MySQL', 'MongoDB', 'Redis', 'AlloyDB', 'pgvector', 'Firebase', 'Supabase'],
+  },
   {
     category: 'Cloud & DevOps',
-    items: ['GCP', 'AWS', 'Docker', 'CI/CD', 'Git', 'RabbitMQ', 'Pub/Sub', 'Apache Pulsar'],
+    items: ['AWS', 'GCP', 'Docker', 'Kubernetes', 'GitHub Actions', 'RabbitMQ', 'Pub/Sub', 'Apache Pulsar'],
+  },
+  {
+    category: 'Security',
+    items: ['OAuth2', 'JWT Auth', 'RBAC', 'Multi-Tenancy', 'Row-Level Security', 'Keycloak SSO'],
+  },
+  {
+    category: 'Testing',
+    items: ['Playwright', 'Cypress', 'Jest', 'Vitest', 'Selenium', 'TDD', 'E2E Testing'],
   },
 ];
 
@@ -214,8 +264,8 @@ export const metrics: Metric[] = [
 ];
 
 export const stats = [
-  { value: '6+', label: 'Years shipping' },
-  { value: '4', label: 'Featured products' },
+  { value: '7+', label: 'Years shipping' },
+  { value: '6', label: 'Featured products' },
   { value: '3', label: 'Engineering teams' },
 ] as const;
 

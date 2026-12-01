@@ -126,8 +126,7 @@ export function Projects() {
           <span className="text-gradient">ship to real users</span>.
         </h2>
         <p className="max-w-xs text-sm text-muted">
-          From an AI cybersecurity platform to a government event system — a few that
-          stand out.
+          From an AI cybersecurity platform to a property marketplace and government event system — six products that stand out.
         </p>
       </div>
 

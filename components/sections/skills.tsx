@@ -31,7 +31,7 @@ export function Skills() {
             Tools I reach for, grouped by <span className="text-gradient">how I think</span>.
           </h2>
           <p className="mt-5 max-w-md text-muted">
-            Six years of production work across the stack — pick a cluster to explore it.
+            Seven years of production work across the stack — pick a cluster to explore it.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-2">
