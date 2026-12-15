@@ -1,6 +1,6 @@
 # Nabeel Ahmad: portfolio
 
-Personal portfolio of Nabeel Ahmad, Full Stack Software Engineer based in Lahore, Pakistan.
+Personal portfolio of Nabeel Ahmad, Full Stack Software Engineer based in Lahore, Pakistan
 Live at [nabeelahmad.vercel.app](https://nabeelahmad.vercel.app).
 
 A single dark page with a live HUD strip, a project console with autoplay, a changelog-style
