@@ -10,9 +10,9 @@ const config: Config = {
   theme: {
     extend: {
       fontFamily: {
-        display: ['var(--font-fraunces)', 'Georgia', 'serif'],
-        sans: ['var(--font-inter)', 'system-ui', 'sans-serif'],
-        mono: ['var(--font-mono-face)', 'ui-monospace', 'monospace'],
+        display: ['var(--f-archivo)', 'system-ui', 'sans-serif'],
+        sans: ['var(--f-instrument)', 'system-ui', 'sans-serif'],
+        mono: ['var(--f-jb)', 'ui-monospace', 'monospace'],
       },
       colors: {
         ink: 'var(--text)',
